@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hello! I'm Legens246
+# 👋 Hello! I'm Legens246 😜
 
 # I’m Mishanya, but most know me by my alias Legens. I build a community of fellow vibe coders.
 
