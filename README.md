@@ -11,3 +11,8 @@ I’m Mishanya, but most know me by my alias Legens. I build a community of fell
 </div>
 
 <img src="https://raw.githubusercontent.com/Legens246/Legens/main/terminal.gif" width="120px" alt="wave gif" />
+      <br/>
+      <span style="color: #4ade80; font-family: monospace;">chatgpt.com/$ <span style="color: white;">c</span></span>
+    </td>
+  </tr>
+</table>
