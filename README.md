@@ -11,10 +11,13 @@ I’m Mishanya, but most know me by my alias Legens. I build a community of fell
 </div>
 
 <div align="center">
+  <table>
+    <tr>
       <td style="background-color: #000000; padding: 20px; text-align: center;">
-<img src="https://raw.githubusercontent.com/Legens246/Legens/main/terminal.gif" width="120px" alt="terminal gif" />
-      <br/>
-      <span style="color: #4ade80; font-family: monospace;"> <span style="color: white;"></span></span>
-    </td>
-  </tr>
-</table>
+        <img src="https://raw.githubusercontent.com/Legens246/Legens/main/terminal.gif" width="400px" alt="terminal gif" />
+        <br/>
+        <span style="color: #4ade80; font-family: monospace;"><span style="color: white;"></span></span>
+      </td>
+    </tr>
+  </table>
+</div>
